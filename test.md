@@ -1,4 +1,4 @@
-> **NOTE**
+> [!NOTE]
 >
 > Det er ønsket i den grad det er mulig at rettigheter til disker kun gis til driftsgrupper som følger navnepolicy så det er mulig å identifisere gruppeeier og at det er snakk om en driftsgruppe
 
